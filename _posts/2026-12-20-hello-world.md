@@ -9,7 +9,7 @@ This is the first post on this blog. Over the next 16 weeks, I'm going to study 
 
 ## Why I'm doing this
 
-For years I've helped large Korean companies in regulated industries adopt new technology safely: network separation, identity and access management, and security reviews that can take months. AI coding agents are now arriving at the same companies, and they raise the same hard questions:
+For years I've helped large Korean companies in regulated industries adopt new technology safely: network separation and air-gapped environments, identity and access management, and security reviews that can take months. AI coding agents are now arriving at the same companies, and they raise the same hard questions:
 
 - Where does the code and data go?
 - How do we control what an agent can access?

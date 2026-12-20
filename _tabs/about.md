@@ -4,7 +4,7 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-I'm Woojin, a solutions engineer from Korea with a background in **network, security, IAM, and network separation (망분리)** for regulated industries.
+I'm Woojin, a solutions engineer from Korea with a background in **network, security, IAM, and network separation (망분리) including air-gapped environments** for regulated industries.
 
 This blog is my public notebook as I go deeper into **enterprise AI and agentic software development**:
 
