@@ -1,6 +1,6 @@
 ---
 title: "Starting a 16-week journey into enterprise AI"
-date: 2026-12-20 20:00:00 +0900
+date: 2026-12-20 19:30:00 +0900
 categories: [Journal]
 tags: [career, enterprise-ai, learning-plan]
 ---
